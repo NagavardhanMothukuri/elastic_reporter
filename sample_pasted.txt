@@ -1,0 +1,897 @@
+# 3: POST sf_acceptedleadsreport/_search [200 OK]
+{
+  "took": 1,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780653601697,
+      "value_as_string": "2026-06-05T10:00:01.697Z"
+    }
+  }
+}
+# 15: POST sf_accounttypereport/_search [200 OK]
+{
+  "took": 3,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 1131,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780653721318,
+      "value_as_string": "2026-06-05T10:02:01.318Z"
+    }
+  }
+}
+# 27: POST sf_loanreportbycitystate/_search [200 OK]
+{
+  "took": 96,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654103779,
+      "value_as_string": "2026-06-05T10:08:23.779Z"
+    }
+  }
+}
+# 39: POST sf_byzipcode/_search [200 OK]
+{
+  "took": 133,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654071265,
+      "value_as_string": "2026-06-05T10:07:51.265Z"
+    }
+  }
+}
+# 51: POST sf_dm_status/_search [200 OK]
+{
+  "took": 1,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 1131,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780653842189,
+      "value_as_string": "2026-06-05T10:04:02.189Z"
+    }
+  }
+}
+# 63: POST sf_byabanumber/_search [200 OK]
+{
+  "took": 53,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654230848,
+      "value_as_string": "2026-06-05T10:10:30.848Z"
+    }
+  }
+}
+# 75: POST sf_approvedline_state/_search [200 OK]
+{
+  "took": 9,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654323044,
+      "value_as_string": "2026-06-05T10:12:03.044Z"
+    }
+  }
+}
+# 87: POST sf_originatedline_state/_search [200 OK]
+{
+  "took": 3,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 7941,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654382385,
+      "value_as_string": "2026-06-05T10:13:02.385Z"
+    }
+  }
+}
+# 99: POST sf_channel*/_search [200 OK]
+{
+  "took": 10,
+  "timed_out": false,
+  "_shards": {
+    "total": 5,
+    "successful": 5,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654564726,
+      "value_as_string": "2026-06-05T10:16:04.726Z"
+    }
+  }
+}
+# 111: POST sf_channel-state/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780651202766,
+      "value_as_string": "2026-06-05T09:20:02.766Z"
+    }
+  }
+}
+# 123: POST sf_loanfundedandapprovedline/_search [200 OK]
+{
+  "took": 11,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654564348,
+      "value_as_string": "2026-06-05T10:16:04.348Z"
+    }
+  }
+}
+# 135: POST sf_loanfundedandapprovedrefinancedline/_search [200 OK]
+{
+  "took": 10,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654682353,
+      "value_as_string": "2026-06-05T10:18:02.353Z"
+    }
+  }
+}
+# 147: POST returnposting/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 194,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1779101343280,
+      "value_as_string": "2026-05-18T10:49:03.280Z"
+    }
+  }
+}
+# 159: POST sf_achins*/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1778839994377,
+      "value_as_string": "2026-05-15T10:13:14.377Z"
+    }
+  }
+}
+# 171: POST sf_achrequests/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780414353473,
+      "value_as_string": "2026-06-02T15:32:33.473Z"
+    }
+  }
+}
+# 183: POST sf_achtransactions_raw/_search [200 OK]
+{
+  "took": 297,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780575547208,
+      "value_as_string": "2026-06-04T12:19:07.208Z"
+    }
+  }
+}
+# 195: POST sf_cardtransactions_raw/_search [200 OK]
+{
+  "took": 49,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780575628917,
+      "value_as_string": "2026-06-04T12:20:28.917Z"
+    }
+  }
+}
+# 207: POST sf_cardpaymentperformance/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 1040,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780639805140,
+      "value_as_string": "2026-06-05T06:10:05.140Z"
+    }
+  }
+}
+# 219: POST sf_opentransactionreport/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780651100284,
+      "value_as_string": "2026-06-05T09:18:20.284Z"
+    }
+  }
+}
+# 231: POST sf_customer*/_search [200 OK]
+{
+  "took": 51,
+  "timed_out": false,
+  "_shards": {
+    "total": 2,
+    "successful": 2,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654682013,
+      "value_as_string": "2026-06-05T10:18:02.013Z"
+    }
+  }
+}
+# 243: POST sf_50dollarapproval/_search [200 OK]
+{
+  "took": 52,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 6919,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654525974,
+      "value_as_string": "2026-06-05T10:15:25.974Z"
+    }
+  }
+}
+# 255: POST sf_sus*/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 4472,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780651801102,
+      "value_as_string": "2026-06-05T09:30:01.102Z"
+    }
+  }
+}
+# 267: POST sf_risk*/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780651685819,
+      "value_as_string": "2026-06-05T09:28:05.819Z"
+    }
+  }
+}
+# 279: POST sf_leadreport-raw*/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780651390904,
+      "value_as_string": "2026-06-05T09:23:10.904Z"
+    }
+  }
+}
+# 291: POST sf_eft_monthly/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 97,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780647301148,
+      "value_as_string": "2026-06-05T08:15:01.148Z"
+    }
+  }
+}
+# 303: POST sf_eft_daily/_search [200 OK]
+{
+  "took": 7,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 601,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780647301098,
+      "value_as_string": "2026-06-05T08:15:01.098Z"
+    }
+  }
+}
+# 315: POST sf_tablerowcount/_search [200 OK]
+{
+  "took": 44,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780639430987,
+      "value_as_string": "2026-06-05T06:03:50.987Z"
+    }
+  }
+}
+# 327: POST sf_dailyleadavgresponsetime/_search [200 OK]
+{
+  "took": 3,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 370,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654503470,
+      "value_as_string": "2026-06-05T10:15:03.470Z"
+    }
+  }
+}
+# 339: POST sf_leadperformance*/_search [200 OK]
+{
+  "took": 18,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 1850,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654503691,
+      "value_as_string": "2026-06-05T10:15:03.691Z"
+    }
+  }
+}
+# 351: POST sf_cumulativeleadperformance/_search [200 OK]
+{
+  "took": 772,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654579586,
+      "value_as_string": "2026-06-05T10:16:19.586Z"
+    }
+  }
+}
+# 363: POST sf_cumulativeleadperformance_drill/_search [200 OK]
+{
+  "took": 753,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654581208,
+      "value_as_string": "2026-06-05T10:16:21.208Z"
+    }
+  }
+}
+# 375: POST sf_tekambileadperformance/_search [200 OK]
+{
+  "took": 80,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654504385,
+      "value_as_string": "2026-06-05T10:15:04.385Z"
+    }
+  }
+}
+# 387: POST sf_tekambireport/_search [200 OK]
+{
+  "took": 3,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 267,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654501714,
+      "value_as_string": "2026-06-05T10:15:01.714Z"
+    }
+  }
+}
+# 399: POST sf_clarityresponsetime/_search [200 OK]
+{
+  "took": 41,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780654505197,
+      "value_as_string": "2026-06-05T10:15:05.197Z"
+    }
+  }
+}
+# 411: POST sf_leaddashboard/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 10000,
+      "relation": "gte"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": 1780647002510,
+      "value_as_string": "2026-06-05T08:10:02.510Z"
+    }
+  }
+}
+# 423: POST sf_leaddashboard_cpf/_search [200 OK]
+{
+  "took": 0,
+  "timed_out": false,
+  "_shards": {
+    "total": 1,
+    "successful": 1,
+    "skipped": 0,
+    "failed": 0
+  },
+  "hits": {
+    "total": {
+      "value": 308,
+      "relation": "eq"
+    },
+    "max_score": null,
+    "hits": []
+  },
+  "aggregations": {
+    "latest_update": {
+      "value": null
+... (file truncated for brevity)
